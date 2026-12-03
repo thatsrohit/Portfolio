@@ -12,16 +12,8 @@ import {
 } from "@react-three/rapier";
 
 const textureLoader = new THREE.TextureLoader();
-const imageUrls = [
-  "/images/python.webp",
-  "/images/flask.webp",
-  "/images/aws.webp",
-  "/images/selenium.webp",
-  "/images/google-workspace.webp",
-  "/images/javascript.webp",
-  "/images/git.webp",
-  "/images/bash.webp",
-];
+const skills = ["Python","HTML","JavaScript","CSS","Java","C","C++","Flask","AWS","Selenium","Google APIs","Git","Bash"];
+const imageUrls = ["/images/tech/python.svg","/images/tech/html.svg","/images/tech/javascript.svg","/images/tech/css.svg","/images/tech/java.svg","/images/tech/c.svg","/images/tech/c--.svg","/images/tech/flask.svg","/images/tech/aws.svg","/images/tech/selenium.svg","/images/tech/google-apis.svg","/images/tech/git.svg","/images/tech/bash.svg"];
 const textures = imageUrls.map((url) => textureLoader.load(url));
 
 const sphereGeometry = new THREE.SphereGeometry(1, 28, 28);
@@ -126,8 +118,11 @@ function Pointer({ vec = new THREE.Vector3(), isActive }: PointerProps) {
 
 const TechStack = () => {
   const [isActive, setIsActive] = useState(false);
+  const [showCanvas, setShowCanvas] = useState(window.innerWidth > 1024);
 
   useEffect(() => {
+    const resize = () => setShowCanvas(window.innerWidth > 1024);
+    window.addEventListener('resize', resize);
     const handleScroll = () => {
       const scrollY = window.scrollY || document.documentElement.scrollTop;
       const threshold = document
@@ -149,6 +144,7 @@ const TechStack = () => {
     window.addEventListener("scroll", handleScroll);
     return () => {
       window.removeEventListener("scroll", handleScroll);
+      window.removeEventListener("resize", resize);
     };
   }, []);
   const materials = useMemo(() => {
@@ -170,7 +166,7 @@ const TechStack = () => {
     <div className="techstack">
       <h2> My Tech Stack</h2>
 
-      <Canvas
+      {showCanvas && <Canvas
         shadows
         gl={{ alpha: true, stencil: false, depth: false, antialias: false }}
         camera={{ position: [0, 0, 20], fov: 32.5, near: 1, far: 100 }}
@@ -206,7 +202,8 @@ const TechStack = () => {
         <EffectComposer enableNormalPass={false}>
           <N8AO color="#0f002c" aoRadius={2} intensity={1.15} />
         </EffectComposer>
-      </Canvas>
+      </Canvas>}
+      <div className="tech-legend" aria-label="Technology stack">{skills.map(skill => <span key={skill}>{skill}</span>)}</div>
     </div>
   );
 };

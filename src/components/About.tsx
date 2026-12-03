@@ -6,10 +6,10 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Tech enthusiast and Data Associate at YAL.ai.<br />
-          Grew from Prompt Engineering intern to full-time via Python automation.<br />
-          I build AI assistants, chatbots, and automation with Selenium, APIs, and AWS.<br />
-          Open to collaborations in AI, automation, and cloud projects.
+          Data Team Lead at YAL.ai, leading 60–70 remote team members.<br />
+          I grew from prompt engineering into AI data operations and Python automation.<br />
+          I build practical tools with Selenium, Google Workspace APIs and cloud environments.<br />
+          BCA graduate. Open to remote opportunities and collaborations.
         </p>
       </div>
     </div>

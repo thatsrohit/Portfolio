@@ -18,12 +18,11 @@ const Career = () => {
                 <h4>Bachelor of Computer Applications</h4>
                 <h5>PDM University</h5>
               </div>
-              <h3>2022-2025</h3>
+              <h3>Oct 2022 – Aug 2025</h3>
             </div>
             <p>
-              Currently pursuing BCA with focus on programming, data structures, 
-              and software development. Gained foundational knowledge in computer 
-              science principles and practical programming skills.
+              Completed a Bachelor of Computer Applications, with a foundation in programming,
+              data structures and software development.
             </p>
           </div>
           <div className="career-info-box">
@@ -32,7 +31,7 @@ const Career = () => {
                 <h4>Prompt Engineer (Internship)</h4>
                 <h5>YAL.ai (Remote)</h5>
               </div>
-              <h3>Apr-Jun 2025</h3>
+              <h3>Apr – Jun 2025</h3>
             </div>
             <p>
               Designed optimized prompts for ChatGPT workflows and automated tasks with 
@@ -46,13 +45,19 @@ const Career = () => {
                 <h4>Data Associate (Full-time)</h4>
                 <h5>YAL.ai (Remote)</h5>
               </div>
-              <h3>Jul 2025 - Present</h3>
+              <h3>Jul 2025 – May 2026</h3>
             </div>
             <p>
-              Currently handling data processing, cleaning, and organizing for AI systems. 
-              Developing Python automation tools with PyAutoGUI, Selenium, and Google 
-              Workspace integration. Working on cloud development with AWS VPS & RDP servers.
+              Handled, cleaned and organized data for AI systems. Automated workflows with Python,
+              Selenium, PyAutoGUI and Google Sheets, Docs and Drive. Worked with VPS and RDP environments.
             </p>
+          </div>
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role"><h4>Data Team Lead</h4><h5>YAL.ai (Remote)</h5></div>
+              <h3>Jun 2026 – Present</h3>
+            </div>
+            <p>Lead a remote team of 60–70 members in AI data operations, building on hands-on experience in data processing, prompt engineering and Python automation.</p>
           </div>
         </div>
       </div>

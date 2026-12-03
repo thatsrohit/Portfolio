@@ -126,21 +126,21 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>AI/ML</h3>
-              <h4>Prompt Engineering & AI Solutions</h4>
+              <h3>AI / DATA</h3>
+              <h4>Data Operations & Team Leadership</h4>
               <p>
-                I design prompts, build custom GPTs, and create AI solutions that solve real problems and improve efficiency.
+                I lead a remote data team of 60–70 members, organize data for AI systems, and design prompts and custom GPTs for practical workflows.
               </p>
               <h5>Skills & Experience</h5>
               <div className="what-content-flex">
-                <div className="what-tags">N8N</div>   
-                <div className="what-tags">ML</div>
-                <div className="what-tags">RL</div>
-                <div className="what-tags">Data Entry</div>
-                <div className="what-tags">Agents</div>
+                <div className="what-tags">Team Leadership</div>
+                <div className="what-tags">Data Cleaning</div>
+                <div className="what-tags">Data Operations</div>
+                <div className="what-tags">Prompt Engineering</div>
+                <div className="what-tags">ChatGPT</div>
                 <div className="what-tags">AI Workflows</div>
-                <div className="what-tags">GUI Agents</div>
-                <div className="what-tags">AI Assistants</div>
+                <div className="what-tags">Custom GPTs</div>
+                <div className="what-tags">n8n</div>
               </div>
               <div className="what-arrow"></div>
             </div>

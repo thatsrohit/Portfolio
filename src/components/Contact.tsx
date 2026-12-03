@@ -10,14 +10,16 @@ const Contact = () => {
           <div className="contact-box">
             <h4>Email</h4>
             <p>
-              <a href="mailto:rohit.singh143@gmail.com" data-cursor="disable">
-                rohit.singh143@gmail.com
+              <a href="mailto:thatsrohitwork@gmail.com" data-cursor="disable">
+                thatsrohitwork@gmail.com
               </a>
             </p>
+            <h4>Phone</h4>
+            <p><a href="tel:+917494959140">+91 74949 59140</a></p>
             <h4>Location</h4>
             <p>
               <span data-cursor="disable">
-                Remote (Available Worldwide)
+                Jhajjar, Haryana, India · Open to remote work
               </span>
             </p>
           </div>
@@ -32,7 +34,7 @@ const Contact = () => {
               Github <MdArrowOutward />
             </a>
             <a
-              href="https://linkedin.com/in/rohitsingh143"
+              href="https://linkedin.com/in/thatsrohit"
               target="_blank"
               data-cursor="disable"
               className="contact-social"
@@ -61,7 +63,7 @@ const Contact = () => {
               Designed and Developed <br /> by <span>Rohit Singh</span>
             </h2>
             <h5>
-              <MdCopyright /> 2025
+              <MdCopyright /> {new Date().getFullYear()}
             </h5>
           </div>
         </div>

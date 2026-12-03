@@ -7,7 +7,7 @@ import Landing from "./Landing";
 import Navbar from "./Navbar";
 import SocialIcons from "./SocialIcons";
 import WhatIDo from "./WhatIDo";
-import Work from "./Work";
+import ProjectBrowser from "./ProjectBrowser";
 import setSplitText from "./utils/splitText";
 
 const TechStack = lazy(() => import("./TechStack"));
@@ -19,15 +19,15 @@ const MainContainer = ({ children }: PropsWithChildren) => {
 
   useEffect(() => {
     const resizeHandler = () => {
-      setSplitText();
       setIsDesktopView(window.innerWidth > 1024);
     };
-    resizeHandler();
+    const timer = window.setTimeout(setSplitText, 1600);
     window.addEventListener("resize", resizeHandler);
     return () => {
       window.removeEventListener("resize", resizeHandler);
+      window.clearTimeout(timer);
     };
-  }, [isDesktopView]);
+  }, []);
 
   return (
     <div className="container-main">
@@ -42,11 +42,13 @@ const MainContainer = ({ children }: PropsWithChildren) => {
             <About />
             <WhatIDo />
             <Career />
-            <Work />
-            {isDesktopView && (
+            <ProjectBrowser />
+            {isDesktopView ? (
               <Suspense fallback={<div>Loading....</div>}>
                 <TechStack />
               </Suspense>
+            ) : (
+              <section className="techstack"><h2>My Tech Stack</h2><div className="tech-legend" aria-label="Technology stack">{['Python','HTML','JavaScript','CSS','Java','C','C++','Flask','AWS','Selenium','Google APIs','Git','Bash'].map(skill => <span key={skill}>{skill}</span>)}</div></section>
             )}
             <Contact />
           </div>

@@ -30,3 +30,5 @@ node_modules
 
 .vercel
 *.tsbuildinfo
+
+qa/

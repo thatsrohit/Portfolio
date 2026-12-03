@@ -10,6 +10,7 @@ export let smoother: ScrollSmoother;
 
 const Navbar = () => {
   useEffect(() => {
+    if (!document.getElementById('smooth-wrapper')) return;
     smoother = ScrollSmoother.create({
       wrapper: "#smooth-wrapper",
       content: "#smooth-content",
@@ -21,13 +22,13 @@ const Navbar = () => {
     });
 
     smoother.scrollTop(0);
-    smoother.paused(true);
+    smoother.paused(false);
 
     let links = document.querySelectorAll(".header ul a");
     links.forEach((elem) => {
       let element = elem as HTMLAnchorElement;
       element.addEventListener("click", (e) => {
-        if (window.innerWidth > 1024) {
+        if (window.innerWidth > 1024 && element.hasAttribute('data-href')) {
           e.preventDefault();
           let elem = e.currentTarget as HTMLAnchorElement;
           let section = elem.getAttribute("data-href");
@@ -35,9 +36,11 @@ const Navbar = () => {
         }
       });
     });
-    window.addEventListener("resize", () => {
+    const resize = () => {
       ScrollSmoother.refresh(true);
-    });
+    };
+    window.addEventListener("resize", resize);
+    return () => { window.removeEventListener('resize', resize); smoother?.kill(); };
   }, []);
   return (
     <>
@@ -46,25 +49,28 @@ const Navbar = () => {
           rohit.dev
         </a>
         <a
-          href="mailto:rohit.singh143@gmail.com"
+          href="mailto:thatsrohitwork@gmail.com"
           className="navbar-connect"
           data-cursor="disable"
         >
-          rohit.singh143@gmail.com
+          thatsrohitwork@gmail.com
         </a>
         <ul>
           <li>
-            <a data-href="#about" href="#about">
+            <a href="/projects"><HoverLinks text="PROJECTS" /></a>
+          </li>
+          <li>
+            <a data-href="#about" href="/#about">
               <HoverLinks text="ABOUT" />
             </a>
           </li>
           <li>
-            <a data-href="#work" href="#work">
+            <a data-href="#work" href="/#work">
               <HoverLinks text="WORK" />
             </a>
           </li>
           <li>
-            <a data-href="#contact" href="#contact">
+            <a data-href="#contact" href="/#contact">
               <HoverLinks text="CONTACT" />
             </a>
           </li>

@@ -76,5 +76,6 @@ export default function setSplitText() {
     );
   });
 
-  ScrollTrigger.addEventListener("refresh", () => setSplitText());
+  // Resize is handled by MainContainer. A refresh listener here recursively
+  // rebuilt text and accumulated listeners on every ScrollTrigger refresh.
 }

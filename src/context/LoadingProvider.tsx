@@ -24,7 +24,20 @@ export const LoadingProvider = ({ children }: PropsWithChildren) => {
     setIsLoading,
     setLoading,
   };
-  useEffect(() => {}, [loading]);
+  // The original intro must never hold the page hostage to a model or shader.
+  useEffect(() => {
+    const timer = window.setTimeout(() => setIsLoading(false), 1400);
+    return () => window.clearTimeout(timer);
+  }, []);
+  useEffect(() => {
+    if (isLoading) return;
+    document.body.style.overflowY = "auto";
+    import("../components/utils/initialFX")
+      .then(({ initialFX }) => initialFX())
+      .catch(() => {
+        document.querySelectorAll<HTMLElement>(".header,.icons-section,.nav-fade").forEach(el => { el.style.opacity = "1"; });
+      });
+  }, [isLoading]);
 
   return (
     <LoadingContext.Provider value={value as LoadingType}>

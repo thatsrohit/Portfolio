@@ -21,9 +21,6 @@
     "noFallthroughCasesInSwitch": true
   },
   "include": [
-    "src/main.tsx",
-    "src/Portfolio.tsx",
-    "src/data/projects.ts",
-    "src/vite-env.d.ts"
+    "src"
   ]
 }
