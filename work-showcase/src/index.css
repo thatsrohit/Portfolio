@@ -47,3 +47,5 @@ html {scroll-behavior:smooth;scroll-padding-top:24px}body{overflow-x:hidden;over
 .fitbin-previews .live-image-0 img,.fitbin-previews .live-image-2 img{object-fit:cover;object-position:center top}
 
 @media(min-width:641px) and (max-width:1023px){.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.work-card>img.contain-preview{object-fit:contain;background:#0b0d10}
