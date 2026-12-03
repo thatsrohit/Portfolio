@@ -60,7 +60,7 @@ const SocialIcons = () => {
     <div className="icons-section">
       <div className="social-icons" data-cursor="icons" id="social">
         <span>
-          <a href="https://github.com/iamx-yt" target="_blank">
+          <a href="https://github.com/thatsrohit" target="_blank">
             <FaGithub />
           </a>
         </span>
@@ -70,12 +70,12 @@ const SocialIcons = () => {
           </a>
         </span>
         <span>
-          <a href="https://t.me/iamxyt" target="_blank">
+          <a href="https://x.com/thatsrohit_" target="_blank">
             <FaXTwitter />
           </a>
         </span>
         <span>
-          <a href="https://www.instagram.com/iamx_yt/" target="_blank">
+          <a href="https://www.instagram.com/thatsrohit_/" target="_blank">
             <FaInstagram />
           </a>
         </span>

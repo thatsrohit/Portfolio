@@ -26,7 +26,7 @@ const Contact = () => {
           <div className="contact-box">
             <h4>Social</h4>
             <a
-              href="https://github.com/iamx-yt"
+              href="https://github.com/thatsrohit"
               target="_blank"
               data-cursor="disable"
               className="contact-social"
@@ -42,15 +42,15 @@ const Contact = () => {
               Linkedin <MdArrowOutward />
             </a>
             <a
-              href="https://t.me/iamxyt"
+              href="https://x.com/thatsrohit_"
               target="_blank"
               data-cursor="disable"
               className="contact-social"
             >
-              Telegram <MdArrowOutward />
+              Twitter / X <MdArrowOutward />
             </a>
             <a
-              href="https://www.instagram.com/iamx_yt/"
+              href="https://www.instagram.com/thatsrohit_/"
               target="_blank"
               data-cursor="disable"
               className="contact-social"
