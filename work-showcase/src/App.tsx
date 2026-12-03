@@ -2,10 +2,12 @@ import { useState, useEffect } from 'react';
 import {HeroSection} from './components/HeroSection';
 import {ProjectsSection} from './components/ProjectsSection';
 import {ServicesSection} from './components/ServicesSection';
+import {CallRequestDialog} from './components/CallRequestDialog';
 import {ProjectDetails} from './ProjectDetails';
 import {type Project} from './data/projects';
 import {showcaseProjects} from './data/showcase-projects';
 export default function App(){
+ const [callOpen,setCallOpen]=useState(false);
  const [selected,setSelected]=useState<Project|null>(null);
  const [category,setCategory]=useState('All');
  const showcase=showcaseProjects;
@@ -15,7 +17,7 @@ export default function App(){
 
  return <main>
  <HeroSection onOpenContact={openContact}/>
- <ProjectsSection onSelectProject={id=>setSelected(showcase.find(p=>p.id===id)||null)}/>
+ <ProjectsSection onBookCall={()=>setCallOpen(true)} onSelectProject={id=>setSelected(showcase.find(p=>p.id===id)||null)}/>
 
  <section id="about" className="work-section approach"><p className="eyebrow">A little context</p><h2 className="hero-heading">Your business,<br/>built for the web.</h2><p>I'm Rohit, a freelance developer. I build websites for local businesses and create apps and automation tools. My focus is a clear, useful experience that makes your work easy to explore and your business easy to contact.</p><div className="process"><span>01 / Understand your business</span><span>02 / Design & build</span><span>03 / Launch & refine</span></div></section>
  <ServicesSection/>
@@ -27,6 +29,7 @@ export default function App(){
  <div className="card-copy"><p className="eyebrow">{p.category} · {p.status}</p><h3>{p.title}<span aria-hidden="true">↗</span></h3><p>{p.summary}</p><span className="view-project">View project</span></div></button>)}</div>
  </section>
  <footer id="contact" className="work-section"><p className="eyebrow">Have a project in mind?</p><h2 className="hero-heading">Let's build it.</h2><p>Tell me about your business, what you need and your timeline.</p><a className="contact-link" href="mailto:thatsrohitwork@gmail.com">thatsrohitwork@gmail.com ↗</a><div className="footer-line"><span>Rohit Singh · Freelance developer</span><span>Websites / Apps / Automation</span></div></footer>
+ {callOpen&&<CallRequestDialog onClose={()=>setCallOpen(false)}/>}
  {selected&&<ProjectDetails project={selected} onClose={()=>setSelected(null)}/>}
  </main>;
 }

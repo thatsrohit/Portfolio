@@ -10,6 +10,7 @@ interface ProjectCardProps {
   totalCards: number;
   progress: MotionValue<number>;
   onSelectProject:(id:string)=>void;
+  onBookCall:()=>void;
 }
 
 const ProjectCard: React.FC<ProjectCardProps> = ({
@@ -18,6 +19,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
   totalCards,
   progress,
   onSelectProject,
+  onBookCall,
 }) => {
   const targetScale = 1 - (totalCards - 1 - index) * 0.03;
   const rangeStart = index * (1 / totalCards);
@@ -53,11 +55,11 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
           </div>
 
           <div className="self-start md:self-center">
-            <div className="live-card-actions">{project.url&&<a className="demo-live-button" href={project.url} target="_blank" rel="noreferrer">Live project &#8599;</a>}{project.projectId?<button className="demo-live-button" onClick={()=>onSelectProject(project.projectId!)}>{project.url?'Details & gallery':'View app & gallery'}</button>:<button type="button" className="demo-live-button" disabled>Live project · coming soon</button>}</div>
+            <div className="live-card-actions">{project.callToAction?<button className="demo-live-button" onClick={onBookCall}>Book a discovery call &#8599;</button>:<>{project.url&&<a className="demo-live-button" href={project.url} target="_blank" rel="noreferrer">Live project &#8599;</a>}{project.projectId?<button className="demo-live-button" onClick={()=>onSelectProject(project.projectId!)}>{project.url?'Details & gallery':'View app & gallery'}</button>:<button type="button" className="demo-live-button" disabled>Live project · coming soon</button>}</>}</div>
           </div>
         </div>
 
-        {project.images?<div className={`live-project-images ${project.projectId==='fitbin'?'fitbin-previews':''}`}>{project.images.map((src,i)=><button className={`live-image live-image-${i}`} key={src} onClick={()=>onSelectProject(project.projectId!)} aria-label={`View ${project.title} gallery`}><picture>{project.desktopImages&&<source media="(min-width:768px)" srcSet={project.desktopImages[i]}/>}<img src={src} alt={`${project.title} project presentation ${i+1}`} loading="lazy"/></picture></button>)}</div>:<div className="demo-previews" aria-label={`Demo layout for project ${project.number}`}>
+        {project.callToAction?<div className="next-project"><div className="next-project-copy"><span className="eyebrow">The next success story could be yours</span><h4>Let's put your<br/>business here.</h4><p>You've seen what I build. Let's talk about a website or app built around your business.</p><button className="button primary" onClick={onBookCall}>Book a discovery call &#8599;</button><span className="next-project-note">Share your idea. We'll find a time to talk.</span></div><div className="next-project-steps"><div><span>01 / Your idea</span><strong>What are you building?</strong><p>A new website, an app, or a better experience for your customers.</p></div><div><span>02 / Our first conversation</span><strong>Let's make a plan.</strong><p>We'll discuss your goals, the scope and your timeline.</p></div></div></div>:project.images?<div className={`live-project-images ${project.projectId==='fitbin'?'fitbin-previews':''}`}>{project.images.map((src,i)=><button className={`live-image live-image-${i}`} key={src} onClick={()=>onSelectProject(project.projectId!)} aria-label={`View ${project.title} gallery`}><picture>{project.desktopImages&&<source media="(min-width:768px)" srcSet={project.desktopImages[i]}/>}<img src={src} alt={`${project.title} project presentation ${i+1}`} loading="lazy"/></picture></button>)}</div>:<div className="demo-previews" aria-label={`Demo layout for project ${project.number}`}>
           <div className="demo-preview demo-preview-small"><span>Website / Android app</span><strong>Your next project</strong><span>Screenshot placeholder</span></div>
           <div className="demo-preview demo-preview-tall"><span>Gallery preview</span><strong>{project.number}</strong><span>Project assets coming soon</span></div>
           <div className="demo-preview demo-preview-wide"><span>Live experience</span><strong>Built to explore.</strong><span>Demo slot · code to be added</span></div>
@@ -69,9 +71,10 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
 
 interface ProjectsSectionProps {
  onSelectProject:(id:string)=>void;
+ onBookCall:()=>void;
 }
 
-export const ProjectsSection: React.FC<ProjectsSectionProps> = ({onSelectProject}) => {
+export const ProjectsSection: React.FC<ProjectsSectionProps> = ({onSelectProject,onBookCall}) => {
   const containerRef = useRef<HTMLDivElement>(null);
 
   const { scrollYProgress } = useScroll({
@@ -104,6 +107,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({onSelectProject
             totalCards={LIVE_PROJECTS.length}
             progress={scrollYProgress}
             onSelectProject={onSelectProject}
+            onBookCall={onBookCall}
           />
         ))}
       </div>

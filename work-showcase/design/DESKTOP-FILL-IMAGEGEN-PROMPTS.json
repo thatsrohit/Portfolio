@@ -1,0 +1,84 @@
+[
+  {
+    "key": "mussoorie-desktop-left-1",
+    "path": "D:/CodexWork/rohit-portfolio/work-showcase/design/mussoorie-rooms.jpg",
+    "subject": "The Mussoorie House hotel rooms website",
+    "palette": "olive and ivory",
+    "shape": "1536x544",
+    "prompt": "Create a new ULTRAWIDE landscape 1536x544 portfolio thumbnail for The Mussoorie House hotel rooms website. This will fill a shallow horizontal image slot, edge to edge. Use the reference as the actual UI source, preserving its branding, colors and feature content. Show one large near-front-on browser/UI surface, with its important content recomposed as a close-up editorial presentation across the horizontal frame; retain recognisable headings and source imagery, avoid tiny page previews. olive and ivory accents, refined product showcase lighting. Crucial: no black side bars, no padding borders, no large empty background; the interface fills at least 90% of canvas width. No extra caption text or watermark. Output MUST be wide landscape around 1536x544, never square or portrait. This is a promotional mockup, not a redesigned product.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-7851819c-873a-4977-9303-6d9837bf362d.png"
+  },
+  {
+    "key": "mussoorie-desktop-left-2",
+    "path": "D:/CodexWork/rohit-portfolio/work-showcase/design/mussoorie-dining.jpg",
+    "subject": "The Mussoorie House dining website",
+    "palette": "olive and warm ivory",
+    "shape": "1536x688",
+    "prompt": "Create a new ULTRAWIDE landscape 1536x688 portfolio thumbnail for The Mussoorie House dining website. This will fill a shallow horizontal image slot, edge to edge. Use the reference as the actual UI source, preserving its branding, colors and feature content. Show one large near-front-on browser/UI surface, with its important content recomposed as a close-up editorial presentation across the horizontal frame; retain recognisable headings and source imagery, avoid tiny page previews. olive and warm ivory accents, refined product showcase lighting. Crucial: no black side bars, no padding borders, no large empty background; the interface fills at least 90% of canvas width. No extra caption text or watermark. Output MUST be wide landscape around 1536x688, never square or portrait. This is a promotional mockup, not a redesigned product.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-29e1bf9e-5144-4609-8979-4b1570d88eb3.png"
+  },
+  {
+    "key": "thatsego-desktop-left-1",
+    "path": "D:/CodexWork/rohit-portfolio/public/projects/thatsego-hero.webp",
+    "subject": "ThatsEGO studded-mask fashion storefront",
+    "palette": "black and silver",
+    "shape": "1536x544",
+    "prompt": "Create a new ULTRAWIDE landscape 1536x544 portfolio thumbnail for ThatsEGO studded-mask fashion storefront. This will fill a shallow horizontal image slot, edge to edge. Use the reference as the actual UI source, preserving its branding, colors and feature content. Show one large near-front-on browser/UI surface, with its important content recomposed as a close-up editorial presentation across the horizontal frame; retain recognisable headings and source imagery, avoid tiny page previews. black and silver accents, refined product showcase lighting. Crucial: no black side bars, no padding borders, no large empty background; the interface fills at least 90% of canvas width. No extra caption text or watermark. Output MUST be wide landscape around 1536x544, never square or portrait. This is a promotional mockup, not a redesigned product.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-182f887e-dd18-4ac4-8697-22e957792122.png"
+  },
+  {
+    "key": "thatsego-desktop-left-2",
+    "path": "D:/CodexWork/rohit-portfolio/public/projects/thatsego-products.webp",
+    "subject": "ThatsEGO Stud Mask and Diamond Mask catalogue",
+    "palette": "black and silver",
+    "shape": "1536x688",
+    "prompt": "Create a new ULTRAWIDE landscape 1536x688 portfolio thumbnail for ThatsEGO Stud Mask and Diamond Mask catalogue. This will fill a shallow horizontal image slot, edge to edge. Use the reference as the actual UI source, preserving its branding, colors and feature content. Show one large near-front-on browser/UI surface, with its important content recomposed as a close-up editorial presentation across the horizontal frame; retain recognisable headings and source imagery, avoid tiny page previews. black and silver accents, refined product showcase lighting. Crucial: no black side bars, no padding borders, no large empty background; the interface fills at least 90% of canvas width. No extra caption text or watermark. Output MUST be wide landscape around 1536x688, never square or portrait. This is a promotional mockup, not a redesigned product.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-95769333-4af5-4152-897a-7b14ed1bddab.png"
+  },
+  {
+    "key": "fitbin-desktop-left-1",
+    "path": "D:/CodexWork/rohit-portfolio/public/projects/fitbin-workout.webp",
+    "subject": "Fitbin Android workout planner",
+    "palette": "black and subtle violet",
+    "shape": "1536x544",
+    "prompt": "Create a new ULTRAWIDE landscape 1536x544 portfolio thumbnail for Fitbin Android workout planner. This will fill a shallow horizontal image slot, edge to edge. Use the reference as the actual UI source, preserving its branding, colors and feature content. Show enlarged, beautifully composed close-up sections of the Android app interface on a slightly angled black glass screen surface, with the relevant calendar/workout or progress activity cards filling the frame. This is Android only: no desktop monitor, no web browser, no invented landscape app layout. Do not show a tiny full-height phone lost in wide empty space. black and subtle violet accents, refined product showcase lighting. Crucial: no black side bars, no padding borders, no large empty background; the interface fills at least 90% of canvas width. No extra caption text or watermark. Output MUST be wide landscape around 1536x544, never square or portrait. This is a promotional mockup, not a redesigned product.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-bb261f61-24fa-40cf-b055-8a23541cc8a9.png"
+  },
+  {
+    "key": "fitbin-desktop-left-2",
+    "path": "D:/CodexWork/rohit-portfolio/public/projects/fitbin-progress.webp",
+    "subject": "Fitbin Android training progress screen",
+    "palette": "black and subtle violet",
+    "shape": "1536x688",
+    "prompt": "Create a new ULTRAWIDE landscape 1536x688 portfolio thumbnail for Fitbin Android training progress screen. This will fill a shallow horizontal image slot, edge to edge. Use the reference as the actual UI source, preserving its branding, colors and feature content. Show enlarged, beautifully composed close-up sections of the Android app interface on a slightly angled black glass screen surface, with the relevant calendar/workout or progress activity cards filling the frame. This is Android only: no desktop monitor, no web browser, no invented landscape app layout. Do not show a tiny full-height phone lost in wide empty space. black and subtle violet accents, refined product showcase lighting. Crucial: no black side bars, no padding borders, no large empty background; the interface fills at least 90% of canvas width. No extra caption text or watermark. Output MUST be wide landscape around 1536x688, never square or portrait. This is a promotional mockup, not a redesigned product.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-e3d3172e-be9f-4961-aaea-7c0602cc53f7.png"
+  },
+  {
+    "key": "brand-hotel-desktop-left-1",
+    "path": "D:/CodexWork/rohit-portfolio/work-showcase/design/brand-hotel-stays.jpg",
+    "subject": "Your Brand Hotel Bangkok stay catalogue",
+    "palette": "peach and sunset amber",
+    "shape": "1536x544",
+    "prompt": "Create a new ULTRAWIDE landscape 1536x544 portfolio thumbnail for Your Brand Hotel Bangkok stay catalogue. This will fill a shallow horizontal image slot, edge to edge. Use the reference as the actual UI source, preserving its branding, colors and feature content. Show one large near-front-on browser/UI surface, with its important content recomposed as a close-up editorial presentation across the horizontal frame; retain recognisable headings and source imagery, avoid tiny page previews. peach and sunset amber accents, refined product showcase lighting. Crucial: no black side bars, no padding borders, no large empty background; the interface fills at least 90% of canvas width. No extra caption text or watermark. Output MUST be wide landscape around 1536x544, never square or portrait. This is a promotional mockup, not a redesigned product.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-9c13d82d-bcbd-4b15-9c70-0ca52f1deb28.png"
+  },
+  {
+    "key": "brand-hotel-desktop-left-2",
+    "path": "D:/CodexWork/rohit-portfolio/work-showcase/design/brand-hotel-details.jpg",
+    "subject": "Your Brand Hotel Bangkok villa detail view",
+    "palette": "peach and sunset amber",
+    "shape": "1536x688",
+    "prompt": "Create a new ULTRAWIDE landscape 1536x688 portfolio thumbnail for Your Brand Hotel Bangkok villa detail view. This will fill a shallow horizontal image slot, edge to edge. Use the reference as the actual UI source, preserving its branding, colors and feature content. Show one large near-front-on browser/UI surface, with its important content recomposed as a close-up editorial presentation across the horizontal frame; retain recognisable headings and source imagery, avoid tiny page previews. peach and sunset amber accents, refined product showcase lighting. Crucial: no black side bars, no padding borders, no large empty background; the interface fills at least 90% of canvas width. No extra caption text or watermark. Output MUST be wide landscape around 1536x688, never square or portrait. This is a promotional mockup, not a redesigned product.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-a2d3eb6b-ad2d-4b21-a758-2bd9cc3a27d0.png"
+  },
+  {
+    "key": "fitbin-desktop-main-v2",
+    "path": "D:/CodexWork/rohit-portfolio/public/projects/fitbin-workout.webp",
+    "paths": [
+      "D:/CodexWork/rohit-portfolio/public/projects/fitbin-workout.webp",
+      "D:/CodexWork/rohit-portfolio/public/projects/fitbin-progress.webp"
+    ],
+    "prompt": "Generate a new premium LANDSCAPE 1536x1024 Fitbin Android app portfolio presentation. Two large Android phones side by side: left uses reference 1 workout planner, right uses reference 2 progress screen. Preserve both actual UIs and their dark glass/anime patterned appearance and text as faithfully as possible. No desktop monitors, browser windows, tablets or invented features. Full phones visible and large, minimal margins, charcoal studio with restrained violet rim lighting and subtle grounded shadow, no excessive neon, no extra logos or words. Compose to fill a wide 3:2 image slot edge to edge; no pillarboxing or big unused space.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-4d05b230-be5e-4f4e-bc5c-3f24cb62b4ad.png"
+  }
+]
