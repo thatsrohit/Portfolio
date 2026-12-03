@@ -1,6 +1,6 @@
 # Client-facing work portfolio
 
-Live: https://thatsrohit-work.vercel.app
+Live: https://thatsrohit.vercel.app
 
 This preserves the second portfolio's Kanit typography, dark palette, mascot and gradient button. The original overlapping live-project cards follow the mascot, with The Mussoorie House, ThatsEGO and Fitbin in slots 1–3; slot 4 is Your Brand Hotel; slot 5 remains a demo. The screenshot gallery comes after the introduction and services, just before contact. No career history, education, resume, personal social accounts or precise home location are shipped here. Contact uses thatsrohitwork@gmail.com.
 
