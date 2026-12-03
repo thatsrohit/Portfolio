@@ -50,7 +50,8 @@ html {scroll-behavior:smooth;scroll-padding-top:24px}body{overflow-x:hidden;over
 
 .work-card>img.contain-preview{object-fit:contain;background:#0b0d10}
 
-/* Stable square / portrait composition at every viewport, including phones. */
+/* Phone-only square / portrait composition. */
+@media(max-width:767px){
 .live-project-images,.demo-previews{width:100%;max-width:600px;margin-inline:auto;display:grid;grid-template-columns:1fr 1.35fr;grid-template-rows:auto auto;gap:clamp(10px,1.5vw,18px)}
 .live-image,.demo-preview{min-height:0;min-width:0}
 .live-image-0,.demo-preview-small{grid-column:1;grid-row:1;aspect-ratio:1}
@@ -58,6 +59,16 @@ html {scroll-behavior:smooth;scroll-padding-top:24px}body{overflow-x:hidden;over
 .live-image-1,.demo-preview-tall{grid-column:2;grid-row:1/span 2;aspect-ratio:auto}
 .live-image img{display:block;width:100%;height:100%;object-fit:contain}
 .demo-preview{padding:clamp(12px,2vw,26px)}.demo-preview-tall strong{font-size:clamp(42px,8vw,120px)}
-@media(max-width:767px){.live-image,.demo-preview{border-radius:20px}.demo-preview span{font-size:9px;letter-spacing:.06em}.demo-preview strong{font-size:clamp(16px,4vw,24px)}.demo-preview-tall strong{font-size:clamp(42px,12vw,65px)}}
+.live-image,.demo-preview{border-radius:20px}.demo-preview span{font-size:9px;letter-spacing:.06em}.demo-preview strong{font-size:clamp(16px,4vw,24px)}.demo-preview-tall strong{font-size:clamp(42px,12vw,65px)}
+}
 
 .live-project-images .live-image img{position:absolute;inset:0}
+
+/* Tablet and desktop retain the original full-width landscape showcase. */
+@media(min-width:768px){
+.live-project-images,.demo-previews{width:100%;max-width:none;margin-inline:0;grid-template-columns:5fr 7fr;grid-template-rows:160px 200px;gap:18px}
+.live-image-0,.demo-preview-small{grid-column:1;grid-row:1;aspect-ratio:auto}
+.live-image-2,.demo-preview-wide{grid-column:1;grid-row:2;aspect-ratio:auto}
+.live-image-1,.demo-preview-tall{grid-column:2;grid-row:1/span 2;aspect-ratio:auto}
+.fitbin-previews .live-image-0 img,.fitbin-previews .live-image-2 img{object-fit:cover;object-position:center top}
+}

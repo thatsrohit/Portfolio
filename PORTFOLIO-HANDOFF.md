@@ -47,3 +47,5 @@ Work top cards now: 01 Premium Hotel (https://premium-hotel.vercel.app/), 02 Tha
 4 December shape correction: top cards must keep square left images and portrait right main image on BOTH desktop and mobile. Removed desktop landscape picture source switches. Generated square UI presentation mockups for four populated projects, plus portrait mockups for both corrected hotels. Real screenshot modal galleries unchanged. Slot 5 demo uses matching square/portrait layout.
 
 4 December domain update: user requested https://thatsrohit.vercel.app as the work portfolio domain. Retired thatsrohit-work.vercel.app; CV domain remains thatsrohit-cv.vercel.app. Work project ID unchanged. Updated canonical/Open Graph metadata.
+
+Latest user correction: square-left/portrait-right top-card layout was intended ONLY for phones. Scoped to max-width:767px. Tablet/desktop min-width:768px restore original full-width 5fr/7fr, 160px/200px row landscape layout, using previous desktop screenshot/wide mockup assets from desktopImages. Mobile assets/layout unchanged.

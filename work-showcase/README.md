@@ -16,3 +16,5 @@ Cards use responsive generated presentation mockups (portrait on phone, landscap
 Correction 4 December: hoteldemos.vercel.app is the user-owned first hotel project; premium-hotel.vercel.app belonged to someone else and is removed from the showcase along with its current assets. Slot 4 uses yourbrandhotel.vercel.app. Hotel cards use actual live website captures. The visible mockup badge is removed. Fitbin left previews fill landscape frames with detail crops while full screenshots remain in the modal.
 
 Top-card composition is now fixed at two square previews on the left and a portrait panel on the right on every screen size. There are no landscape source switches. New generated square mockups and hotel portrait mockups are stored under public/showcase. Actual screenshot galleries stay separate. Slot 5 remains a demo with the same geometry.
+
+Latest correction: square-left/portrait-right panels and generated square assets apply ONLY below 768px. Tablet/desktop (768px+) restore the full-width 5:7 landscape composition and previous wide screenshot/mockup sources via desktopImages. Do not apply the phone composition globally.
