@@ -8,7 +8,8 @@ export function ProjectDetails({ project, onClose }: { project: Project; onClose
   useEffect(() => { setSelected(project.thumbnail ? -1 : 0); }, [project.id, project.thumbnail]);
   useEffect(() => {
     const previous = document.activeElement as HTMLElement | null;
-    const overflow = document.body.style.overflow;
+    const overflowX = document.body.style.overflowX;
+    const overflowY = document.body.style.overflowY;
     document.body.style.overflow = 'hidden';
     panel.current?.focus();
     const key = (e: KeyboardEvent) => {
@@ -22,7 +23,12 @@ export function ProjectDetails({ project, onClose }: { project: Project; onClose
       }
     };
     document.addEventListener('keydown', key);
-    return () => { document.body.style.overflow = overflow; document.removeEventListener('keydown', key); previous?.focus(); };
+    return () => {
+      document.body.style.overflowX = overflowX;
+      document.body.style.overflowY = overflowY;
+      document.removeEventListener('keydown', key);
+      previous?.focus({ preventScroll: true });
+    };
   }, [onClose]);
   return <div className="detail-layer is-pinned" onClick={onClose}>
     <div ref={panel} tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby="project-title" className="detail-panel" onClick={e => e.stopPropagation()}>

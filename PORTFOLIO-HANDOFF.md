@@ -21,3 +21,13 @@ Browser QA completed on restored original design: actual character rendering, wo
 Latest social profiles: Instagram thatsrohit_, Twitter/X thatsrohit_, LinkedIn thatsrohit, GitHub thatsrohit. Old Telegram and iamx_yt profile links removed. Fitbin now uses an ImageGen promotional mockup as its thumbnail; see design/IMAGEGEN.md for the exact prompt and asset provenance. Actual device screenshots remain in its gallery.
 
 Latest QA: desktop hover produced zero dialogs; clicking opened one modal; moving away kept it open; gallery switched to the actual workout capture; phone tap opened the modal. Manual close verified. Original character centered and rendered. Updated resume PDF email verified in extracted text and full-page render.
+
+## Follow-up: ThatsEGO, scroll recovery and resume access
+
+ThatsEGO is now the fourth featured project and appears in the Websites archive category: eleven total projects, still exactly five categories. Nine user-provided screenshots are preserved in design/thatsego and optimized under public/projects. Verified site content and Firebase script references support the stack description. Public source links: https://thatsego.com/ and https://thatsego.com/about .
+
+Reproduced the user's actual scroll lock: opening/closing a project dialog cleared the inline overflow-y:auto via an empty overflow shorthand, exposing the old body overflow:hidden rule. After close the computed body overflow was hidden and wheel scrolling could not leave the project section. Fixed by saving/restoring overflowX and overflowY separately and making the default body vertically scrollable. Focus restoration uses preventScroll.
+
+Replaced the project section's document pin with a native horizontal track and Previous/Next controls. It keeps the original alternating card presentation, stacks on mobile, and never consumes vertical wheel input. Removed 50000vw decorative pseudo-elements from the native track to avoid excessive horizontal scroll extents. Smooth scrolling uses normal speed with a shorter easing delay.
+
+Regression verified in Chrome: open fourth project → select gallery image → close → computed overflow-y is auto; wheel scroll reaches the contact footer. The track reaches its exact end and disables Next. Mobile at 390px: Escape closes, scrolling remains enabled, no horizontal page overflow, archive search finds ThatsEGO. Updated resume text was checked for the new email and Team Lead role; both the original resume rail and an explicit Download updated resume action in Contact point to the updated PDF with a version query.

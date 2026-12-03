@@ -22,6 +22,8 @@ const Contact = () => {
                 Jhajjar, Haryana, India · Open to remote work
               </span>
             </p>
+            <h4>Resume</h4>
+            <a className="resume-contact-link" href="/resume/Rohit-Singh-Resume.pdf?v=20261203" download="Rohit-Singh-Resume.pdf">Download updated resume</a>
           </div>
           <div className="contact-box">
             <h4>Social</h4>
