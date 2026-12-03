@@ -3,18 +3,19 @@ import {HeroSection} from './components/HeroSection';
 import {ProjectsSection} from './components/ProjectsSection';
 import {ServicesSection} from './components/ServicesSection';
 import {ProjectDetails} from './ProjectDetails';
-import {projects,type Project} from './data/projects';
+import {type Project} from './data/projects';
+import {showcaseProjects} from './data/showcase-projects';
 export default function App(){
  const [selected,setSelected]=useState<Project|null>(null);
  const [category,setCategory]=useState('All');
- const showcase=projects.filter(p=>p.images.length>0&&(Boolean(p.url)||p.category==='Apps'));
+ const showcase=showcaseProjects;
  const categories=['All','Websites','Android apps'];
  useEffect(()=>{if(location.pathname.startsWith('/projects'))document.getElementById('project-archive')?.scrollIntoView()},[]);
  const openContact=()=>document.getElementById('contact')?.scrollIntoView({behavior:'smooth'});
 
  return <main>
  <HeroSection onOpenContact={openContact}/>
- <ProjectsSection/>
+ <ProjectsSection onSelectProject={id=>setSelected(showcase.find(p=>p.id===id)||null)}/>
 
  <section id="about" className="work-section approach"><p className="eyebrow">A little context</p><h2 className="hero-heading">Your business,<br/>built for the web.</h2><p>I'm Rohit, a freelance developer. I build websites for local businesses and create apps and automation tools. My focus is a clear, useful experience that makes your work easy to explore and your business easy to contact.</p><div className="process"><span>01 / Understand your business</span><span>02 / Design & build</span><span>03 / Launch & refine</span></div></section>
  <ServicesSection/>

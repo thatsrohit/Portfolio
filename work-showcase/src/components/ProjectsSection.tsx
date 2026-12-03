@@ -2,13 +2,14 @@ import React, { useRef } from 'react';
 import { motion, useScroll, useTransform, MotionValue } from 'framer-motion';
 import { FadeIn } from './FadeIn';
 
-import { DEMO_PROJECTS, type DemoProject } from '../data/live-projects';
+import { LIVE_PROJECTS, type LiveProject } from '../data/live-projects';
 
 interface ProjectCardProps {
-  project: DemoProject;
+  project: LiveProject;
   index: number;
   totalCards: number;
   progress: MotionValue<number>;
+  onSelectProject:(id:string)=>void;
 }
 
 const ProjectCard: React.FC<ProjectCardProps> = ({
@@ -16,6 +17,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
   index,
   totalCards,
   progress,
+  onSelectProject,
 }) => {
   const targetScale = 1 - (totalCards - 1 - index) * 0.03;
   const rangeStart = index * (1 / totalCards);
@@ -51,25 +53,25 @@ const ProjectCard: React.FC<ProjectCardProps> = ({
           </div>
 
           <div className="self-start md:self-center">
-            <button type="button" className="demo-live-button" disabled>Live project · coming soon</button>
+            <div className="live-card-actions">{project.url&&<a className="demo-live-button" href={project.url} target="_blank" rel="noreferrer">Live project &#8599;</a>}{project.projectId?<button className="demo-live-button" onClick={()=>onSelectProject(project.projectId!)}>{project.url?'Details & gallery':'View app & gallery'}</button>:<button type="button" className="demo-live-button" disabled>Live project · coming soon</button>}</div>
           </div>
         </div>
 
-        <div className="demo-previews" aria-label={`Demo layout for project ${project.number}`}>
+        {project.images?<div className="live-project-images">{project.images.map((src,i)=><button className={`live-image live-image-${i}`} key={src} onClick={()=>onSelectProject(project.projectId!)} aria-label={`View ${project.title} gallery`}><picture>{i===1&&<source media="(min-width:768px)" srcSet={src.replace("-mockup.webp","-wide.webp")}/>}<img src={src} alt={project.alts?.[i]||project.title} loading="lazy"/></picture>{i===1&&<span className="mockup-label">AI presentation mockup</span>}</button>)}</div>:<div className="demo-previews" aria-label={`Demo layout for project ${project.number}`}>
           <div className="demo-preview demo-preview-small"><span>Website / Android app</span><strong>Your next project</strong><span>Screenshot placeholder</span></div>
           <div className="demo-preview demo-preview-tall"><span>Gallery preview</span><strong>{project.number}</strong><span>Project assets coming soon</span></div>
           <div className="demo-preview demo-preview-wide"><span>Live experience</span><strong>Built to explore.</strong><span>Demo slot · code to be added</span></div>
-        </div>
+        </div>}
       </motion.article>
     </div>
   );
 };
 
 interface ProjectsSectionProps {
-
+ onSelectProject:(id:string)=>void;
 }
 
-export const ProjectsSection: React.FC<ProjectsSectionProps> = () => {
+export const ProjectsSection: React.FC<ProjectsSectionProps> = ({onSelectProject}) => {
   const containerRef = useRef<HTMLDivElement>(null);
 
   const { scrollYProgress } = useScroll({
@@ -92,15 +94,16 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = () => {
         Live projects
       </FadeIn>
 
-      <p className="demo-intro">Five demo slots for upcoming live projects. Screenshots, details and code will be added here.</p>
+      <p className="demo-intro">Selected websites and Android apps. Explore a live website or open the project gallery.</p>
       <div ref={containerRef} className="relative">
-        {DEMO_PROJECTS.map((project, index) => (
+        {LIVE_PROJECTS.map((project, index) => (
           <ProjectCard
             key={project.number}
             project={project}
             index={index}
-            totalCards={DEMO_PROJECTS.length}
+            totalCards={LIVE_PROJECTS.length}
             progress={scrollYProgress}
+            onSelectProject={onSelectProject}
           />
         ))}
       </div>

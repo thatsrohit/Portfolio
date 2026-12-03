@@ -1,0 +1,22 @@
+[
+  {
+    "key": "hotel",
+    "path": "D:/CodexWork/rohit-portfolio/work-showcase/design/premium-hotel-live.jpg",
+    "prompt": "Create a premium portfolio product mockup, portrait 1024x1536, using the reference website screenshot as the exact UI content displayed on a desktop browser screen. Preserve its blue sea hero, white search form, pink orange PREMIUMHOTELS logo and existing text. A refined floating desktop browser with a smaller mobile view beside it on a pale blue architectural studio background, subtle shadows, travel atmosphere, editorial product photography. Keep both devices fully inside generous 10% margins; no clipped screens. Do not invent luxury hotel features or booking confirmations. No extra words or captions outside devices. This is a conceptual website presentation, not a redesigned website. High fidelity legible UI where feasible."
+  },
+  {
+    "key": "thatsego",
+    "path": "D:/CodexWork/rohit-portfolio/public/projects/thatsego-hero.webp",
+    "prompt": "Generate a portrait 1024x1536 luxury web design portfolio product mockup using reference website screenshot as screen content. Preserve its monochrome studded mask hero and BUY NOW button faithfully on a floating black desktop browser with a smaller smartphone screen nearby. Black and silver sculptural studio, dramatic soft chrome rim light, restrained high fashion accessory campaign mood. All screens fully visible with 10% safe margins, strong centered composition designed for a tall portfolio image. No extra text, no unrelated brands, no new UI features. A presentation mockup of the supplied website."
+  },
+  {
+    "key": "fitbin",
+    "path": "D:/CodexWork/rohit-portfolio/public/projects/fitbin-workout.webp",
+    "prompt": "Generate a polished portrait 1024x1536 Android app portfolio product mockup using supplied Fitbin screenshot as the exact interface on a premium black Android phone, fully visible front-facing with slight perspective. Preserve dark workout planner UI, calendar and exercise information, do not invent new app features. Deep charcoal studio with subtle violet reflected light, realistic screen reflections, elegant fitness product launch visual. Keep phone inside 12% safe margins with breathing room. No text outside phone, no watermarks. Portrait composition optimized for a tall portfolio card. This is a promotional product mockup, not an actual capture."
+  },
+  {
+    "mode": "built-in image_gen",
+    "landscape_prompt": "Create a LANDSCAPE 1536x1024 version of the portfolio mockup. Preserve reference interface content, colors and identity. Recompose devices large and centered for a wide 3:2 panel with safe margins, no cropping, original studio mood, no extra words. Websites: large desktop browser and smaller phone. Fitbin: two Android phones only.",
+    "fitbin_correction": "Remove desktop monitor and third phone, keep only the two large Android phones. Recenter side by side across landscape 1536x1024 with dark purple studio and violet light, preserving screen content exactly. No desktop, tablets or browser UI; Fitbin is Android only."
+  }
+]
