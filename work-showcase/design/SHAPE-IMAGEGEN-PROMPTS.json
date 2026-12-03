@@ -1,0 +1,62 @@
+[
+  {
+    "key": "mussoorie-square-1",
+    "path": "D:/CodexWork/rohit-portfolio/work-showcase/design/mussoorie-home.jpg",
+    "prompt": "Create one SQUARE 1024x1024 polished portfolio presentation image for mussoorie, variant 1. Use the reference screenshot as exact screen content; preserve branding, colors, interface and existing text. One large floating browser panel showing the supplied website screenshot, with a smaller subtle phone alongside if space permits. Center the device(s) in an elegant olive and warm ivory studio. Compose deliberately for a square thumbnail, subject fills most of the square, safe margins, no clipping, minimal empty space. No captions or text outside devices, no invented features. Output must be exactly square 1:1, not landscape or portrait.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-35940b44-95c7-4e37-824d-0579d9f851dc.png"
+  },
+  {
+    "key": "mussoorie-square-2",
+    "path": "D:/CodexWork/rohit-portfolio/work-showcase/design/mussoorie-rooms.jpg",
+    "prompt": "Create one SQUARE 1024x1024 polished portfolio presentation image for mussoorie, variant 2. Use the reference screenshot as exact screen content; preserve branding, colors, interface and existing text. One large floating browser panel showing the supplied website screenshot, with a smaller subtle phone alongside if space permits. Center the device(s) in an elegant olive and warm ivory studio. Compose deliberately for a square thumbnail, subject fills most of the square, safe margins, no clipping, minimal empty space. No captions or text outside devices, no invented features. Output must be exactly square 1:1, not landscape or portrait.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-fb7b42f4-6b8f-417d-9aa4-5e9070f95b40.png"
+  },
+  {
+    "key": "mussoorie-portrait",
+    "path": "D:/CodexWork/rohit-portfolio/work-showcase/design/mussoorie-home.jpg",
+    "prompt": "Create one PORTRAIT 1024x1536 premium website portfolio mockup for mussoorie. Preserve the supplied screenshot's actual website UI, branding, typography and content on a floating browser screen with a large phone alongside, composed vertically in a refined olive/ivory hillside-inspired studio. Devices entirely visible, near-front facing, with safe margins. Main composition must be portrait 2:3, fill the frame and do not clip any screens. No outside captions, no new features, no irrelevant logos. Promotional presentation of the reference site.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-b1fbba1d-2d49-475e-bcd5-e8bc67aa533b.png"
+  },
+  {
+    "key": "thatsego-square-1",
+    "path": "D:/CodexWork/rohit-portfolio/public/projects/thatsego-hero.webp",
+    "prompt": "Create one SQUARE 1024x1024 polished portfolio presentation image for thatsego, variant 1. Use the reference screenshot as exact screen content; preserve branding, colors, interface and existing text. One large floating browser panel showing the supplied website screenshot, with a smaller subtle phone alongside if space permits. Center the device(s) in an elegant black and chrome studio. Compose deliberately for a square thumbnail, subject fills most of the square, safe margins, no clipping, minimal empty space. No captions or text outside devices, no invented features. Output must be exactly square 1:1, not landscape or portrait.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-cfabf645-e061-4502-87e7-ef9b557b3caa.png"
+  },
+  {
+    "key": "thatsego-square-2",
+    "path": "D:/CodexWork/rohit-portfolio/public/projects/thatsego-products.webp",
+    "prompt": "Create one SQUARE 1024x1024 polished portfolio presentation image for thatsego, variant 2. Use the reference screenshot as exact screen content; preserve branding, colors, interface and existing text. One large floating browser panel showing the supplied website screenshot, with a smaller subtle phone alongside if space permits. Center the device(s) in an elegant black and chrome studio. Compose deliberately for a square thumbnail, subject fills most of the square, safe margins, no clipping, minimal empty space. No captions or text outside devices, no invented features. Output must be exactly square 1:1, not landscape or portrait.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-81afe385-f3e8-443c-a49b-be3c3b9b76a2.png"
+  },
+  {
+    "key": "fitbin-square-1",
+    "path": "D:/CodexWork/rohit-portfolio/public/projects/fitbin-workout.webp",
+    "prompt": "Create one SQUARE 1024x1024 polished portfolio presentation image for fitbin, variant 1. Use the reference screenshot as exact screen content; preserve branding, colors, interface and existing text. One large black ANDROID PHONE only, no desktop/browser/tablet; its entire screen showing the supplied app screenshot. Center the device(s) in an elegant charcoal and violet studio. Compose deliberately for a square thumbnail, subject fills most of the square, safe margins, no clipping, minimal empty space. No captions or text outside devices, no invented features. Output must be exactly square 1:1, not landscape or portrait.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-ea855895-a31a-4781-89ab-4fb580131422.png"
+  },
+  {
+    "key": "fitbin-square-2",
+    "path": "D:/CodexWork/rohit-portfolio/public/projects/fitbin-progress.webp",
+    "prompt": "Create one SQUARE 1024x1024 polished portfolio presentation image for fitbin, variant 2. Use the reference screenshot as exact screen content; preserve branding, colors, interface and existing text. One large black ANDROID PHONE only, no desktop/browser/tablet; its entire screen showing the supplied app screenshot. Center the device(s) in an elegant charcoal and violet studio. Compose deliberately for a square thumbnail, subject fills most of the square, safe margins, no clipping, minimal empty space. No captions or text outside devices, no invented features. Output must be exactly square 1:1, not landscape or portrait.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-43d9ac62-5213-40f2-9e02-e54437d89b10.png"
+  },
+  {
+    "key": "brand-hotel-square-1",
+    "path": "D:/CodexWork/rohit-portfolio/work-showcase/design/brand-hotel-home.jpg",
+    "prompt": "Create one SQUARE 1024x1024 polished portfolio presentation image for brand-hotel, variant 1. Use the reference screenshot as exact screen content; preserve branding, colors, interface and existing text. One large floating browser panel showing the supplied website screenshot, with a smaller subtle phone alongside if space permits. Center the device(s) in an elegant peach sunset studio. Compose deliberately for a square thumbnail, subject fills most of the square, safe margins, no clipping, minimal empty space. No captions or text outside devices, no invented features. Output must be exactly square 1:1, not landscape or portrait.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-66f13af4-dc8c-476f-aed7-7545407692ab.png"
+  },
+  {
+    "key": "brand-hotel-square-2",
+    "path": "D:/CodexWork/rohit-portfolio/work-showcase/design/brand-hotel-details.jpg",
+    "prompt": "Create one SQUARE 1024x1024 polished portfolio presentation image for brand-hotel, variant 2. Use the reference screenshot as exact screen content; preserve branding, colors, interface and existing text. One large floating browser panel showing the supplied website screenshot, with a smaller subtle phone alongside if space permits. Center the device(s) in an elegant peach sunset studio. Compose deliberately for a square thumbnail, subject fills most of the square, safe margins, no clipping, minimal empty space. No captions or text outside devices, no invented features. Output must be exactly square 1:1, not landscape or portrait.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-ca6e9bab-0303-4e9a-932b-9e43d97f0eb8.png"
+  },
+  {
+    "key": "brand-hotel-portrait",
+    "path": "D:/CodexWork/rohit-portfolio/work-showcase/design/brand-hotel-home.jpg",
+    "prompt": "Create one PORTRAIT 1024x1536 premium website portfolio mockup for brand-hotel. Preserve the supplied screenshot's actual website UI, branding, typography and content on a floating browser screen with a large phone alongside, composed vertically in a refined peach Bangkok sunset-inspired studio. Devices entirely visible, near-front facing, with safe margins. Main composition must be portrait 2:3, fill the frame and do not clip any screens. No outside captions, no new features, no irrelevant logos. Promotional presentation of the reference site.",
+    "output": "C:\\Users\\iamxh\\.codex\\generated_images\\01a23bcc-b706-7d31-932b-f99bdd872fdf\\exec-66a67e97-682b-4f05-8c54-75c24cbd3a76.png"
+  }
+]
