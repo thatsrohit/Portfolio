@@ -27,3 +27,6 @@ dist-ssr
 backup/
 .env
 node_modules
+
+.vercel
+*.tsbuildinfo
